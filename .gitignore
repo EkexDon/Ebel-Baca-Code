@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ebelbaca_index/
+.venv/
+venv/
+node_modules/
+.DS_Store
